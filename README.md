@@ -1,6 +1,6 @@
 $\huge\color{#1B5E20}\textbf{\textsf{All things network engineering deployment}}$
 
-**Media & speaking**
+**Media**
 
 - **Guest, Tech Unscripted 2026** — 🎥 [Operational AI Insight](https://www.youtube.com/watch?v=A3yI-mZGIQ8) (podcast video interview)
 - **Panelist, NAB Show 2026** — [Inside Modern Live Sports Production](https://www.nabshow.com/session/inside-modern-live-sports-production-scale-streaming-and-whats-next/) (with Riot Games, Nvidia, Cisco)
