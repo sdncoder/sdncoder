@@ -4,6 +4,7 @@ $\huge\color{#1B5E20}\textbf{\textsf{All things network engineering deployment}}
 
 *[Data center spine-leaf for Olympics production](https://www.sportsvideo.org/2024/07/16/nbc-sports-selects-cisco-for-paris-olympics-ip-networking-support/)* — Sports Video Group, Jul 2024  
 *[The network is the new production truck](https://siliconangle.com/2026/02/03/network-new-production-truck-nbc-sports-betting-big-ai-networking-2026-winter-games/)* — SiliconANGLE, Feb 2026  
+*[Segment-routed WAN for Milano Cortina 2026](https://www.sportsvideo.org/2026/02/05/nbc-sports-has-an-army-of-technology-providers-supporting-milano-cortina-2026-production/)* — Sports Video Group, Feb 2026  
 🎥 *[Operational AI Insight](https://www.youtube.com/watch?v=A3yI-mZGIQ8)* — Tech Unscripted podcast - Jul 2026  
 
   
